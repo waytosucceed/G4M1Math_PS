@@ -1,0 +1,409 @@
+{
+  "heading": "Homework",
+  "topics": [
+    {
+        "heading": "Place Value",
+        "questions": [
+  {
+  "questionNo": 1,
+  "question": "Look at the number <b>6,482</b>.<br>What is the <b>place value of 4</b>?",
+  "options": [
+    { "text": "4" },
+    { "text": "40" },
+    { "text": "400" },
+    { "text": "4,000" }
+  ],
+  "answer": 2
+},
+{
+  "questionNo": 2,
+  "question": "Write the <b>expanded form</b> of <b>5,307</b>.<br><br><b>5,307</b> = ______ + ______ + ______ + ______",
+  "input": ["", "", "", ""],
+  "answer": ["5000", "300", "0", "7"]
+},
+{
+  "questionNo": 3,
+  "question": "State whether the following statement is <b>true or false</b>.<br>The number <b>7,154</b> is <b>greater than 7,514</b>.",
+  "options": [
+    { "text": "True" },
+    { "text": "False" }
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 4,
+  "question": "Arrange the numbers in <b>ascending order</b>.<br> <img width = '45%' src = './assests/images/question/4.png' >",
+  "options": [
+    { "text": "4,318; 4,381; 4,183; 4,813" },
+    { "text": "4,183; 4,318; 4,381; 4,813" },
+    { "text": "4,318; 4,183; 4,381; 4,813" },
+    { "text": "4,183; 4,381; 4,318; 4,813" }
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 5,
+  "question": "Based on the following digits:<br> <img width = '25%' src = './assests/images/question/5.png' ><br>Liam says the <b>greatest number</b> formed is <b>8,531</b>.<br>Olivia says the <b>smallest number</b> formed is <b>1,358</b>.<br>Who is correct?",
+  "options": [
+    { "text": "Liam" },
+    { "text": "Olivia" },
+    { "text": "Both Liam and Olivia" }
+  ],
+  "answer": 2
+},
+{
+  "questionNo": 6,
+  "question": "Which number should be placed in the <b>box</b> to keep the numbers in order from <b>least to greatest</b>? <br> <img width = '45%' src = './assests/images/question/6.png' >",
+  "options": [
+    { "text": "1,420" },
+    { "text": "1,470" },
+    { "text": "1,510" },
+    { "text": "1,400" }
+  ],
+  "answer": 1
+}
+]
+
+                 
+      },
+      {
+        "heading": "Addition",
+        "questions": [
+  {
+  "questionNo": 7,
+  "question": "What number do you get when you increase <b>5,368</b> by <b>10</b>?",
+  "options": [
+    { "text": "5,368" },
+    { "text": "5,360" },
+    { "text": "5,468" },
+    { "text": "5,378" }
+  ],
+  "answer": 3
+},
+{
+  "questionNo": 8,
+  "question": "Add and fill in the following blanks.<br>3,214 + 10 = ______<br>3,214 + 100 = ______<br>3,214 + 1,000 = ______",
+  "input": ["", "", ""],
+  "answer": ["3224", "3314", "4214"]
+},
+{
+  "questionNo": 9,
+  "question": "Find the missing number in each sum.<br>6 + ______ = 9<br>60 + ______ = 90<br>600 + ______ = 900<br>6,000 + ______ = 9,000",
+  "input": ["", "", "", ""],
+  "answer": ["3", "30", "300", "3000"]
+},
+{
+  "questionNo": 10,
+  "type": "addition",
+  "question": "Find the following sum.",
+  "layout": {
+    "sign": "+",
+    "carry":  ["_", "_", "_", null],
+    "place":  ["Th", "H", "T", "O"],
+    "top":    ["3",  "7", "4", "6"],
+    "bottom": ["2",  "8", "5", "9"],
+    "result": ["_",  "_", "_", "_"]
+  },
+  "answer": ["6", "6", "0", "5"]
+},
+{
+  "questionNo": 11,
+  "question": "Find the values of <b>P</b> and <b>Q</b> in the following sum.",
+  "options": [
+    { "text": "P = 2, Q = 3" },
+    { "text": "P = 4, Q = 3" },
+    { "text": "P = 3, Q = 2" },
+    { "text": "P = 3, Q = 3" }
+  ],
+  "answer": 3,
+  "image": "./assests/images/question/13.png"
+},
+{
+  "questionNo": 12,
+  "question": "A shop sold <b>2,145</b> notebooks on Monday and <b>1,865</b> notebooks on Tuesday.<br>How many notebooks were sold altogether?",
+  "options": [
+    { "text": "3,910" },
+    { "text": "4,110" },
+    { "text": "4,010" },
+    { "text": "4,020" }
+  ],
+  "answer": 2
+}
+]
+
+
+             
+      },
+      {
+        "heading": "Subtraction",
+        "questions": [
+  {
+  "questionNo": 13,
+  "question": "What number do you get when you decrease <b>7,452</b> by <b>10</b>?",
+  "options": [
+    { "text": "7,442" },
+    { "text": "7,452" },
+    { "text": "7,352" },
+    { "text": "7,450" }
+  ],
+  "answer": 0
+},
+{
+  "questionNo": 14,
+  "question": "Subtract and fill in the following blanks.<br>6,830 − 10 = ______<br>6,830 − 100 = ______<br>6,830 − 1,000 = ______",
+  "input": ["", "", ""],
+  "answer": ["6820", "6730", "5830"]
+},
+{
+  "questionNo": 15,
+  "type": "addition",
+  "question": "Find the difference between the following numbers.",
+  "layout": {
+    "sign": "−",
+    "carry":  ["_", "_", "_", "_"],
+    "place":  ["Th", "H", "T", "O"],
+    "top":    ["8",  "6", "5", "4"],
+    "bottom": ["3",  "7", "2", "8"],
+    "result": ["_",  "_", "_", "_"]
+  },
+  "answer": ["4", "9", "2", "6"]
+},
+{
+  "questionNo": 16,
+  "type": "addition",
+  "question": "Fill in the blank boxes and find the starting number.",
+  "layout": {
+    "sign": "−",
+    "carry":  ["_", "_", null, null],
+    "place":  ["Th", "H", "T", "O"],
+    "top":    ["_",  "_", "_", "_"],
+    "bottom": [null, "3", "6", "0"],
+    "result": ["4",  "7", "1", "5"]
+  },
+  "answer": ["5", "0", "7", "5"]
+},
+{
+  "questionNo": 17,
+  "question": "A library had <b>5,420</b> books. After some old books were removed, <b>3,175</b> books remained.<br>How many books were removed?",
+  "options": [
+    { "text": "2,145" },
+    { "text": "2,255" },
+    { "text": "2,345" },
+    { "text": "2,245" }
+  ],
+  "answer": 3
+}
+]
+
+           
+      },
+      {
+        "heading": "Addition and Subtraction word problems",
+        "questions": [
+  {
+  "questionNo": 18,
+  "question": "A farmer collected <b>2,135 kg</b> of wheat from one field and <b>3,485 kg</b> of wheat from another field.<br>How much wheat did he collect in total?",
+  "options": [
+    { "text": "5,520 kg" },
+    { "text": "5,610 kg" },
+    { "text": "5,620 kg" },
+    { "text": "5,630 kg" }
+  ],
+  "answer": 2
+},
+{
+  "questionNo": 19,
+  "question": "There were <b>75</b> apples in a shop.<br>After taking out <b>26</b> apples, how many apples are in the shop now?",
+  "options": [
+    { "text": "49" },
+    { "text": "51" },
+    { "text": "47" },
+    { "text": "45" }
+  ],
+  "answer": 0
+},
+{
+  "questionNo": 20,
+  "question": "Complete the following table.",
+  "displayType": "table",
+  "input": ["", ""],
+  "tableStructure": [
+    ["Subtract 8"],
+    ["Input",  "Output"],
+    ["41",     "INPUT" ],
+    ["55",     "INPUT" ]
+  ],
+  "answer": ["33", "47"]
+},
+{
+  "questionNo": 21,
+  "question": "A shop had <b>80</b> pencils.<br>It sold <b>35</b> pencils in the morning.<br>Later, the shop received <b>20</b> new pencils.<br>How many pencils are in the shop now?",
+  "options": [
+    { "text": "60" },
+    { "text": "65" },
+    { "text": "70" },
+    { "text": "75" }
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 22,
+  "question": "A library bought <b>40</b> storybooks and <b>25</b> science books.<br>Later, <b>30</b> books were given to another school.<br>How many books are left in the library?",
+  "options": [
+    { "text": "25" },
+    { "text": "30" },
+    { "text": "35" },
+    { "text": "45" }
+  ],
+  "answer": 2
+},
+{
+  "questionNo": 23,
+  "question": "A shop had <b>120</b> notebooks.<br>On Monday, <b>35 fewer</b> notebooks were left than before.<br>On Tuesday, the shop had <b>25 fewer</b> notebooks than Monday.<br>How many notebooks are left in the shop now?",
+  "options": [
+    { "text": "75" },
+    { "text": "70" },
+    { "text": "65" },
+    { "text": "60" }
+  ],
+  "answer": 3
+}
+]
+
+
+                 
+      },
+      {
+        "heading": "Multiplication",
+        "questions": [
+  {
+  "questionNo": 24,
+  "question": "Amelia shows a model using apples.<br>If Amelia adds one apple to every group, which of the following will represent the model?",
+  "image": "./assests/images/question/22.png",
+  "options": [
+    { "text": "4 + 4 + 4" },
+    { "text": "4 + 4 + 4 + 4" },
+    { "text": "5 + 5 + 5" },
+    { "text": "5 + 5 + 5 + 5" }
+  ],
+  "answer": 2
+},
+{
+  "questionNo": 25,
+  "question": "Find the product.<br><br>40 × 30 = ______",
+  "input": [""],
+  "answer": ["1200"]
+},
+{
+  "questionNo": 26,
+  "question": "Which of the following two multiplications give the same product?",
+  "options": [
+    { "text": "6 × 3 and 2 × 7" },
+    { "text": "4 × 5 and 5 × 4" },
+    { "text": "7 × 2 and 3 × 5" },
+    { "text": "8 × 2 and 3 × 6" }
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 27,
+  "question": "<b>Complete the table.</b>",
+  "displayType": "table",
+  "input": ["", ""],
+  "tableStructure": [
+    ["Rule: × 5"],
+    ["Input",  "Output"],
+    ["5",      "25"    ],
+    ["10",     "50"    ],
+    ["15",     "INPUT" ],
+    ["20",     "INPUT" ]
+  ],
+  "answer": ["75", "100"]
+},
+{
+  "questionNo": 28,
+  "question": "Which multiplication sentence matches the skip pattern on the number line? <br> <img width = '45%'  src = './assests/images/question/27.png' >",
+  "options": [
+    { "text": "3 × 5 = 15" },
+    { "text": "4 × 3 = 12" },
+    { "text": "5 × 3 = 15" },
+    { "text": "3 × 4 = 12" }
+  ],
+  "answer": 2
+}
+]
+
+              
+      },
+      {
+        "heading": "Number Patterns",
+        "questions": [
+  {
+  "questionNo": 29,
+  "question": "Complete the following pattern.<br>10, 15, 20, ______, ______",
+  "input": ["", ""],
+  "answer": ["25", "30"]
+},
+{
+  "questionNo": 30,
+  "question": "Complete the following pattern.<br>50, 43, 36, ______, ______",
+  "input": ["", ""],
+  "answer": ["29", "22"]
+},
+{
+  "questionNo": 31,
+  "question": "Look at the pattern.<br><b>18, 15, 17, 14, 16, ___</b><br>What will be the next number?",
+  "options": [
+    { "text": "13" },
+    { "text": "14" },
+    { "text": "12" },
+    { "text": "11" }
+  ],
+  "answer": 0
+},
+{
+  "questionNo": 32,
+  "question": "A number pattern starts at <b>240</b>.<br>Rule: Subtract 20 each time.<br>What is the <b>6th term</b>?",
+  "options": [
+    { "text": "200" },
+    { "text": "180" },
+    { "text": "160" },
+    { "text": "140" }
+  ],
+  "answer": 3
+},
+{
+  "questionNo": 33,
+  "question": "Which of these is <b>not</b> a correct addition or subtraction pattern?",
+  "options": [
+    { "text": "4, 8, 12, 16 (Rule: +4)" },
+    { "text": "70, 60, 50, 40 (Rule: −10)" },
+    { "text": "11, 17, 23, 30 (Rule: +6)" },
+    { "text": "90, 80, 70, 60 (Rule: −10)" }
+  ],
+  "answer": 2
+},
+{
+  "questionNo": 34,
+  "question": "Fill in the blanks.<br>1 hundred = ______ tens<br>3 hundreds = ______ tens",
+  "input": ["", ""],
+  "answer": ["10", "30"]
+},
+{
+  "questionNo": 35,
+  "question": "How many ones are there in <b>2 hundreds</b>?",
+  "options": [
+    { "text": "20" },
+    { "text": "200" },
+    { "text": "2,000" },
+    { "text": "100" }
+  ],
+  "answer": 1
+}
+]
+
+
+                 
+      }
+  ]
+}
